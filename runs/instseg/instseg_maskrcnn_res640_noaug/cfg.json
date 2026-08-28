@@ -1,0 +1,90 @@
+{
+  "use_aois": [
+    "germany",
+    "louisiana_east"
+  ],
+  "run_name": "instseg_maskrcnn_res640_noaug",
+  "val_ratio": 0.2,
+  "seed": 0,
+  "max_images_per_aoi": null,
+  "data_root": "data",
+  "encoding": "utf-8",
+  "num_classes": 3,
+  "txt_to_instseg": {
+    "0": 1,
+    "1": 2
+  },
+  "txt_class_to_coco_category": {
+    "0": 1,
+    "1": 2
+  },
+  "class_names": {
+    "0": "background",
+    "1": "building",
+    "2": "road"
+  },
+  "include_classes": [
+    0,
+    1
+  ],
+  "model_name": "maskrcnn_resnet50_fpn",
+  "pretrained": true,
+  "trainable_backbone_layers": null,
+  "model_score_thresh": 0.05,
+  "model_nms_thresh": 0.5,
+  "model_detections_per_img": 100,
+  "epochs": 60,
+  "patience": 200,
+  "batch_size": 2,
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "momentum": 0.9,
+  "optimizer": "adamw",
+  "grad_clip_norm": 0.0,
+  "device": "cuda",
+  "num_workers": 0,
+  "pin_memory": true,
+  "drop_last": false,
+  "amp": true,
+  "runs_dir": "runs",
+  "monitor": "bbox_map_5095",
+  "metric_score_thr": 0.5,
+  "metric_mask_thr": 0.5,
+  "coco_score_thr": 0.001,
+  "resize_size": 640,
+  "export_size_mode": "resize",
+  "original_image_size": 1300,
+  "crop_size": [
+    640,
+    640
+  ],
+  "crop_mode": "none",
+  "rrc_scale": [
+    0.6,
+    1.0
+  ],
+  "rrc_ratio": [
+    0.9,
+    1.1
+  ],
+  "hsv_h": 0.0,
+  "hsv_s": 0.0,
+  "hsv_v": 0.0,
+  "translate": 0.0,
+  "scale": 0.0,
+  "shear": 0.0,
+  "perspective": 0.0,
+  "fliplr": 0.0,
+  "flipud": 0.0,
+  "erasing": 0.0,
+  "mixup": 0.0,
+  "cutmix": 0.0,
+  "copy_paste": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "auto_augment": null,
+  "remove_duplicate_last_point": true,
+  "clamp_coords": true,
+  "min_points_per_instance": 3,
+  "ignore_invalid_polygons": true
+}

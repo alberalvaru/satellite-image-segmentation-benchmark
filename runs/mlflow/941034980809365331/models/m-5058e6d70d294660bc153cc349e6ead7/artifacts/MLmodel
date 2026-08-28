@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/alber/Documents/TFM/runs/mlflow/941034980809365331/models/m-5058e6d70d294660bc153cc349e6ead7/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.10.19
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.10.0+cu128
+mlflow_version: 3.12.0
+model_id: m-5058e6d70d294660bc153cc349e6ead7
+model_size_bytes: 141773791
+model_uuid: m-5058e6d70d294660bc153cc349e6ead7
+prompts: null
+run_id: cec3e842ea634fc5bde1d0de7e13d9aa
+utc_time_created: '2026-06-06 11:17:48.425675'

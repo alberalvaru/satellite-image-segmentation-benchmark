@@ -1,0 +1,7 @@
+run_name,group_name,model_name,resize_size,crop_mode,crop_size,dice_weight,seed,val_ratio,batch_size,epochs,optimizer,lr,weight_decay,fliplr,flipud,translate,scale,shear,perspective,hsv_h,hsv_s,hsv_v,erasing,use_aois
+semseg_res768_unet_rrc,rrc,unet_resnet34,768,random_resized,"[768, 768]",0.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res768_deeplabv3_rrc,rrc,deeplabv3,768,random_resized,"[768, 768]",0.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res768_segformer_rrc,rrc,segformer,768,random_resized,"[768, 768]",0.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res768_unet_dice15,dice15,unet_resnet34,768,none,"[768, 768]",1.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res768_deeplabv3_dice15,dice15,deeplabv3,768,none,"[768, 768]",1.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res768_segformer_dice15,dice15,segformer,768,none,"[768, 768]",1.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/alber/Documents/TFM/runs/mlflow/941034980809365331/182379357bcd465d9ddaba2ccca69563/artifacts
+end_time: 1780750484686
+entry_point_name: ''
+experiment_id: '941034980809365331'
+lifecycle_stage: active
+run_id: 182379357bcd465d9ddaba2ccca69563
+run_name: instseg_yolo_res640_defaultaug
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780744955983
+status: 3
+tags: []
+user_id: alber

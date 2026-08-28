@@ -1,0 +1,42 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+.env
+
+# Local notebooks, editor settings, and OS files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# SpaceNet8 data and generated data products
+data/raw/
+data/interim/
+data/derived/
+
+
+# Common model and export artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.tensorboard
+wandb/
+mlruns/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak

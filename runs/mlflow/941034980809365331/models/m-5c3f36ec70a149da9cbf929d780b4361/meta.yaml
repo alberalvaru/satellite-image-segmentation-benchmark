@@ -1,0 +1,11 @@
+artifact_location: file:///C:/Users/alber/Documents/TFM/runs/mlflow/941034980809365331/models/m-5c3f36ec70a149da9cbf929d780b4361/artifacts
+creation_timestamp: 1780742542742
+experiment_id: '941034980809365331'
+last_updated_timestamp: 1780742542742
+lifecycle_stage: active
+model_id: m-5c3f36ec70a149da9cbf929d780b4361
+model_type: null
+name: model
+source_run_id: 9c9319cdac2a491e8ea28fb104af7fed
+status: 1
+status_message: null

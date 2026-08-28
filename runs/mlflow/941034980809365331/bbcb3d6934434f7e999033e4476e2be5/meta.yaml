@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/alber/Documents/TFM/runs/mlflow/941034980809365331/bbcb3d6934434f7e999033e4476e2be5/artifacts
+end_time: 1779708676851
+entry_point_name: ''
+experiment_id: '941034980809365331'
+lifecycle_stage: active
+run_id: bbcb3d6934434f7e999033e4476e2be5
+run_name: debug_final-2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779708549351
+status: 3
+tags: []
+user_id: alber

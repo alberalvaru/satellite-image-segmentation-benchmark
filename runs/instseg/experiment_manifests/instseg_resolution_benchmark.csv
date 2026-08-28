@@ -1,0 +1,8 @@
+backend,run_name,model_name,resolution_group,img_size,resize_size,epochs,batch_size,lr,weight_decay,optimizer,seed,val_ratio,use_aois,hsv_h,hsv_s,hsv_v,translate,scale,shear,perspective,fliplr,flipud,mosaic,erasing,mixup,cutmix,copy_paste,auto_augment,crop_mode,grad_accum_steps,early_stopping
+yolo,instseg_yolo_res640_noaug,yolo26m-seg.pt,640,640,,60,2,,,,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+yolo,instseg_yolo_res768_noaug,yolo26m-seg.pt,768,768,,60,2,,,,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+yolo,instseg_yolo_res1024_noaug,yolo26m-seg.pt,1024,1024,,60,2,,,,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,,,
+maskrcnn,instseg_maskrcnn_res640_noaug,maskrcnn_resnet50_fpn,640,,640,60,2,0.0001,0.0001,adamw,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,none,,
+maskrcnn,instseg_maskrcnn_res768_noaug,maskrcnn_resnet50_fpn,768,,768,60,2,0.0001,0.0001,adamw,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,none,,
+maskrcnn,instseg_maskrcnn_res1024_noaug,maskrcnn_resnet50_fpn,1024,,1024,60,2,0.0001,0.0001,adamw,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,none,,
+rtdetr_seg,instseg_rtdetr_seg_noaug,rfdetr-seg-medium,,768,768,60,1,0.0001,0.0001,,0,0.2,"['germany', 'louisiana_east']",0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,,,,,,4,False

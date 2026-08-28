@@ -1,0 +1,82 @@
+{
+  "use_aois": [
+    "germany",
+    "louisiana_east"
+  ],
+  "run_name": "deeplab_768_nocrop_augSoft_BigD",
+  "val_ratio": 0.2,
+  "seed": 0,
+  "max_images_per_aoi": null,
+  "num_classes": 3,
+  "txt_to_semseg": {
+    "0": 1,
+    "1": 2
+  },
+  "class_names": {
+    "0": "background",
+    "1": "building",
+    "2": "road"
+  },
+  "ignore_index": null,
+  "exclude_background_from_metrics": true,
+  "monitor": "miou_nobg",
+  "model_name": "deeplabv3",
+  "pretrained": true,
+  "segformer_model_name": "nvidia/segformer-b0-finetuned-ade-512-512",
+  "segformer_local_files_only": false,
+  "epochs": 60,
+  "patience": 200,
+  "batch_size": 2,
+  "lr": 0.0001,
+  "weight_decay": 0.01,
+  "optimizer": "adamw",
+  "device": "cuda",
+  "num_workers": 0,
+  "amp": true,
+  "dice_weight": 0.0,
+  "ce_weight": null,
+  "runs_dir": "runs",
+  "resize_size": 768,
+  "crop_size": [
+    768,
+    768
+  ],
+  "crop_mode": "none",
+  "rrc_scale": [
+    0.6,
+    1.0
+  ],
+  "rrc_ratio": [
+    0.9,
+    1.1
+  ],
+  "normalize": "imagenet",
+  "imagenet_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "imagenet_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "custom_mean": null,
+  "custom_std": null,
+  "hsv_h": 0.01,
+  "hsv_s": 0.1,
+  "hsv_v": 0.1,
+  "translate": 0.03,
+  "scale": 0.1,
+  "shear": 3.0,
+  "perspective": 0.0,
+  "fliplr": 0.5,
+  "flipud": 0.2,
+  "erasing": 0.02,
+  "mixup": 0.0,
+  "cutmix": 0.0,
+  "copy_paste": 0.0,
+  "mosaic": 0.0,
+  "close_mosaic": 0,
+  "auto_augment": null
+}

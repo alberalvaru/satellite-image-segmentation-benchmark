@@ -1,0 +1,24 @@
+{
+  "ckpt_name": "checkpoint_best_regular.pth",
+  "bbox_map_5095": 0.2846961877934949,
+  "bbox_map50": 0.48297284029775267,
+  "bbox_map75": 0.27864906845841525,
+  "segm_map_5095": 0.11413751051007406,
+  "segm_map50": 0.27703450198597257,
+  "segm_map75": 0.07174133534531525,
+  "segm_per_class": {
+    "building": {
+      "ap_5095": 0.2274035585402029,
+      "ap50": 0.5465920029348691
+    },
+    "road": {
+      "ap_5095": 0.000871462479945232,
+      "ap50": 0.007477001037076083
+    }
+  },
+  "inference_ms": 96.59769687503967,
+  "n_valid_images": 160,
+  "n_predictions": 20735,
+  "gt_json": "C:\\Users\\alber\\Documents\\TFM\\data\\derived\\rt\\valid\\_annotations.coco.json",
+  "pred_json": "C:\\Users\\alber\\Documents\\TFM\\runs\\rt\\instseg_rtdetr_seg_noaug\\best_pred.coco.json"
+}

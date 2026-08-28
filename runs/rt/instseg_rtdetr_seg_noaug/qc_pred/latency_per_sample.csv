@@ -1,0 +1,12 @@
+sample_order,image_id,aoi,image_path,latency_ms
+0,737,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10400100684A4B00_1_11_84.png,1001.9828000804409
+1,654,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10400100684A4B00_1_13_91.png,246.91370001528412
+2,716,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10500500C4DD7000_0_35_61.png,246.71800003852695
+3,671,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10300100AF395C00_2_30_33.png,248.5093999421224
+4,661,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\105001001A0FFC00_0_23_17.png,246.7075000749901
+5,797,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10500500C4DD7000_0_31_61.png,293.9130000304431
+6,746,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10400100684A4B00_1_10_87.png,268.37139995768666
+7,656,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10300100AF395C00_2_15_46.png,256.1718999641016
+8,681,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10400100684A4B00_1_11_83.png,258.2531999796629
+9,692,unknown,C:\Users\alber\Documents\TFM\data\derived\rt\valid\10300100AF395C00_2_21_44.png,274.1419000085443
+MEAN,,,,334.1682800091803

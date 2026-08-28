@@ -1,0 +1,13 @@
+run_name,model_name,resize_size,crop_mode,crop_size,dice_weight,dice_weight_group,seed,val_ratio,batch_size,epochs,optimizer,lr,weight_decay,fliplr,flipud,translate,scale,shear,perspective,hsv_h,hsv_s,hsv_v,erasing,use_aois
+semseg_res678_unet_dice025,unet_resnet34,678,none,"[678, 678]",0.25,0.25,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_deeplabv3_dice025,deeplabv3,678,none,"[678, 678]",0.25,0.25,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_segformer_dice025,segformer,678,none,"[678, 678]",0.25,0.25,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_unet_dice05,unet_resnet34,678,none,"[678, 678]",0.5,0.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_deeplabv3_dice05,deeplabv3,678,none,"[678, 678]",0.5,0.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_segformer_dice05,segformer,678,none,"[678, 678]",0.5,0.5,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_unet_dice075,unet_resnet34,678,none,"[678, 678]",0.75,0.75,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_deeplabv3_dice075,deeplabv3,678,none,"[678, 678]",0.75,0.75,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_segformer_dice075,segformer,678,none,"[678, 678]",0.75,0.75,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_unet_dice10,unet_resnet34,678,none,"[678, 678]",1.0,1.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_deeplabv3_dice10,deeplabv3,678,none,"[678, 678]",1.0,1.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"
+semseg_res678_segformer_dice10,segformer,678,none,"[678, 678]",1.0,1.0,0,0.2,2,60,adamw,0.0001,0.01,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,"['germany', 'louisiana_east']"

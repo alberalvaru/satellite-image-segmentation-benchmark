@@ -1,0 +1,2 @@
+backend,run_name,model_name,resolution_group,img_size,resize_size,epochs,batch_size,lr,weight_decay,seed,val_ratio,use_aois,grad_accum_steps,early_stopping,aug_preset,checkpoint_interval,tensorboard
+rtdetr_seg,instseg_rtdetr_seg_aerial,rfdetr-seg-medium,,768,768,60,1,0.0001,0.0001,0,0.2,"['germany', 'louisiana_east']",4,False,aerial,10,True

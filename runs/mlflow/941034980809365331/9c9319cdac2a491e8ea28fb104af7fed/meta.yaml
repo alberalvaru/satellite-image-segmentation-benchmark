@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/alber/Documents/TFM/runs/mlflow/941034980809365331/9c9319cdac2a491e8ea28fb104af7fed/artifacts
+end_time: null
+entry_point_name: ''
+experiment_id: '941034980809365331'
+lifecycle_stage: active
+run_id: 9c9319cdac2a491e8ea28fb104af7fed
+run_name: zealous-lamb-7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1780742542696
+status: 1
+tags: []
+user_id: alber

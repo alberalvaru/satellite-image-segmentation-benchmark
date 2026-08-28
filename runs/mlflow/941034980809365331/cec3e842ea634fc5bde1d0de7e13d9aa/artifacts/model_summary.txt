@@ -1,0 +1,545 @@
+    | Name                                                                          | Type                                  | Params | Mode  | FLOPs
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+0   | model                                                                         | LWDETR                                | 35.4 M | train | 0    
+1   | model.transformer                                                             | Transformer                           | 10.2 M | train | 0    
+2   | model.transformer.decoder                                                     | TransformerDecoder                    | 7.6 M  | train | 0    
+3   | model.transformer.decoder.layers                                              | ModuleList                            | 7.4 M  | train | 0    
+4   | model.transformer.decoder.layers.0                                            | TransformerDecoderLayer               | 1.5 M  | train | 0    
+5   | model.transformer.decoder.layers.0.self_attn                                  | MultiheadAttention                    | 263 K  | train | 0    
+6   | model.transformer.decoder.layers.0.self_attn.out_proj                         | NonDynamicallyQuantizableLinear       | 65.8 K | train | 0    
+7   | model.transformer.decoder.layers.0.dropout1                                   | Dropout                               | 0      | train | 0    
+8   | model.transformer.decoder.layers.0.norm1                                      | LayerNorm                             | 512    | train | 0    
+9   | model.transformer.decoder.layers.0.cross_attn                                 | MSDeformAttn                          | 156 K  | train | 0    
+10  | model.transformer.decoder.layers.0.cross_attn.sampling_offsets                | Linear                                | 16.4 K | train | 0    
+11  | model.transformer.decoder.layers.0.cross_attn.attention_weights               | Linear                                | 8.2 K  | train | 0    
+12  | model.transformer.decoder.layers.0.cross_attn.value_proj                      | Linear                                | 65.8 K | train | 0    
+13  | model.transformer.decoder.layers.0.cross_attn.output_proj                     | Linear                                | 65.8 K | train | 0    
+14  | model.transformer.decoder.layers.0.linear1                                    | Linear                                | 526 K  | train | 0    
+15  | model.transformer.decoder.layers.0.dropout                                    | Dropout                               | 0      | train | 0    
+16  | model.transformer.decoder.layers.0.linear2                                    | Linear                                | 524 K  | train | 0    
+17  | model.transformer.decoder.layers.0.norm2                                      | LayerNorm                             | 512    | train | 0    
+18  | model.transformer.decoder.layers.0.norm3                                      | LayerNorm                             | 512    | train | 0    
+19  | model.transformer.decoder.layers.0.dropout2                                   | Dropout                               | 0      | train | 0    
+20  | model.transformer.decoder.layers.0.dropout3                                   | Dropout                               | 0      | train | 0    
+21  | model.transformer.decoder.layers.1                                            | TransformerDecoderLayer               | 1.5 M  | train | 0    
+22  | model.transformer.decoder.layers.1.self_attn                                  | MultiheadAttention                    | 263 K  | train | 0    
+23  | model.transformer.decoder.layers.1.self_attn.out_proj                         | NonDynamicallyQuantizableLinear       | 65.8 K | train | 0    
+24  | model.transformer.decoder.layers.1.dropout1                                   | Dropout                               | 0      | train | 0    
+25  | model.transformer.decoder.layers.1.norm1                                      | LayerNorm                             | 512    | train | 0    
+26  | model.transformer.decoder.layers.1.cross_attn                                 | MSDeformAttn                          | 156 K  | train | 0    
+27  | model.transformer.decoder.layers.1.cross_attn.sampling_offsets                | Linear                                | 16.4 K | train | 0    
+28  | model.transformer.decoder.layers.1.cross_attn.attention_weights               | Linear                                | 8.2 K  | train | 0    
+29  | model.transformer.decoder.layers.1.cross_attn.value_proj                      | Linear                                | 65.8 K | train | 0    
+30  | model.transformer.decoder.layers.1.cross_attn.output_proj                     | Linear                                | 65.8 K | train | 0    
+31  | model.transformer.decoder.layers.1.linear1                                    | Linear                                | 526 K  | train | 0    
+32  | model.transformer.decoder.layers.1.dropout                                    | Dropout                               | 0      | train | 0    
+33  | model.transformer.decoder.layers.1.linear2                                    | Linear                                | 524 K  | train | 0    
+34  | model.transformer.decoder.layers.1.norm2                                      | LayerNorm                             | 512    | train | 0    
+35  | model.transformer.decoder.layers.1.norm3                                      | LayerNorm                             | 512    | train | 0    
+36  | model.transformer.decoder.layers.1.dropout2                                   | Dropout                               | 0      | train | 0    
+37  | model.transformer.decoder.layers.1.dropout3                                   | Dropout                               | 0      | train | 0    
+38  | model.transformer.decoder.layers.2                                            | TransformerDecoderLayer               | 1.5 M  | train | 0    
+39  | model.transformer.decoder.layers.2.self_attn                                  | MultiheadAttention                    | 263 K  | train | 0    
+40  | model.transformer.decoder.layers.2.self_attn.out_proj                         | NonDynamicallyQuantizableLinear       | 65.8 K | train | 0    
+41  | model.transformer.decoder.layers.2.dropout1                                   | Dropout                               | 0      | train | 0    
+42  | model.transformer.decoder.layers.2.norm1                                      | LayerNorm                             | 512    | train | 0    
+43  | model.transformer.decoder.layers.2.cross_attn                                 | MSDeformAttn                          | 156 K  | train | 0    
+44  | model.transformer.decoder.layers.2.cross_attn.sampling_offsets                | Linear                                | 16.4 K | train | 0    
+45  | model.transformer.decoder.layers.2.cross_attn.attention_weights               | Linear                                | 8.2 K  | train | 0    
+46  | model.transformer.decoder.layers.2.cross_attn.value_proj                      | Linear                                | 65.8 K | train | 0    
+47  | model.transformer.decoder.layers.2.cross_attn.output_proj                     | Linear                                | 65.8 K | train | 0    
+48  | model.transformer.decoder.layers.2.linear1                                    | Linear                                | 526 K  | train | 0    
+49  | model.transformer.decoder.layers.2.dropout                                    | Dropout                               | 0      | train | 0    
+50  | model.transformer.decoder.layers.2.linear2                                    | Linear                                | 524 K  | train | 0    
+51  | model.transformer.decoder.layers.2.norm2                                      | LayerNorm                             | 512    | train | 0    
+52  | model.transformer.decoder.layers.2.norm3                                      | LayerNorm                             | 512    | train | 0    
+53  | model.transformer.decoder.layers.2.dropout2                                   | Dropout                               | 0      | train | 0    
+54  | model.transformer.decoder.layers.2.dropout3                                   | Dropout                               | 0      | train | 0    
+55  | model.transformer.decoder.layers.3                                            | TransformerDecoderLayer               | 1.5 M  | train | 0    
+56  | model.transformer.decoder.layers.3.self_attn                                  | MultiheadAttention                    | 263 K  | train | 0    
+57  | model.transformer.decoder.layers.3.self_attn.out_proj                         | NonDynamicallyQuantizableLinear       | 65.8 K | train | 0    
+58  | model.transformer.decoder.layers.3.dropout1                                   | Dropout                               | 0      | train | 0    
+59  | model.transformer.decoder.layers.3.norm1                                      | LayerNorm                             | 512    | train | 0    
+60  | model.transformer.decoder.layers.3.cross_attn                                 | MSDeformAttn                          | 156 K  | train | 0    
+61  | model.transformer.decoder.layers.3.cross_attn.sampling_offsets                | Linear                                | 16.4 K | train | 0    
+62  | model.transformer.decoder.layers.3.cross_attn.attention_weights               | Linear                                | 8.2 K  | train | 0    
+63  | model.transformer.decoder.layers.3.cross_attn.value_proj                      | Linear                                | 65.8 K | train | 0    
+64  | model.transformer.decoder.layers.3.cross_attn.output_proj                     | Linear                                | 65.8 K | train | 0    
+65  | model.transformer.decoder.layers.3.linear1                                    | Linear                                | 526 K  | train | 0    
+66  | model.transformer.decoder.layers.3.dropout                                    | Dropout                               | 0      | train | 0    
+67  | model.transformer.decoder.layers.3.linear2                                    | Linear                                | 524 K  | train | 0    
+68  | model.transformer.decoder.layers.3.norm2                                      | LayerNorm                             | 512    | train | 0    
+69  | model.transformer.decoder.layers.3.norm3                                      | LayerNorm                             | 512    | train | 0    
+70  | model.transformer.decoder.layers.3.dropout2                                   | Dropout                               | 0      | train | 0    
+71  | model.transformer.decoder.layers.3.dropout3                                   | Dropout                               | 0      | train | 0    
+72  | model.transformer.decoder.layers.4                                            | TransformerDecoderLayer               | 1.5 M  | train | 0    
+73  | model.transformer.decoder.layers.4.self_attn                                  | MultiheadAttention                    | 263 K  | train | 0    
+74  | model.transformer.decoder.layers.4.self_attn.out_proj                         | NonDynamicallyQuantizableLinear       | 65.8 K | train | 0    
+75  | model.transformer.decoder.layers.4.dropout1                                   | Dropout                               | 0      | train | 0    
+76  | model.transformer.decoder.layers.4.norm1                                      | LayerNorm                             | 512    | train | 0    
+77  | model.transformer.decoder.layers.4.cross_attn                                 | MSDeformAttn                          | 156 K  | train | 0    
+78  | model.transformer.decoder.layers.4.cross_attn.sampling_offsets                | Linear                                | 16.4 K | train | 0    
+79  | model.transformer.decoder.layers.4.cross_attn.attention_weights               | Linear                                | 8.2 K  | train | 0    
+80  | model.transformer.decoder.layers.4.cross_attn.value_proj                      | Linear                                | 65.8 K | train | 0    
+81  | model.transformer.decoder.layers.4.cross_attn.output_proj                     | Linear                                | 65.8 K | train | 0    
+82  | model.transformer.decoder.layers.4.linear1                                    | Linear                                | 526 K  | train | 0    
+83  | model.transformer.decoder.layers.4.dropout                                    | Dropout                               | 0      | train | 0    
+84  | model.transformer.decoder.layers.4.linear2                                    | Linear                                | 524 K  | train | 0    
+85  | model.transformer.decoder.layers.4.norm2                                      | LayerNorm                             | 512    | train | 0    
+86  | model.transformer.decoder.layers.4.norm3                                      | LayerNorm                             | 512    | train | 0    
+87  | model.transformer.decoder.layers.4.dropout2                                   | Dropout                               | 0      | train | 0    
+88  | model.transformer.decoder.layers.4.dropout3                                   | Dropout                               | 0      | train | 0    
+89  | model.transformer.decoder.norm                                                | LayerNorm                             | 512    | train | 0    
+90  | model.transformer.decoder.ref_point_head                                      | MLP                                   | 197 K  | train | 0    
+91  | model.transformer.decoder.ref_point_head.layers                               | ModuleList                            | 197 K  | train | 0    
+92  | model.transformer.decoder.ref_point_head.layers.0                             | Linear                                | 131 K  | train | 0    
+93  | model.transformer.decoder.ref_point_head.layers.1                             | Linear                                | 65.8 K | train | 0    
+94  | model.transformer.enc_output                                                  | ModuleList                            | 855 K  | train | 0    
+95  | model.transformer.enc_output.0                                                | Linear                                | 65.8 K | train | 0    
+96  | model.transformer.enc_output.1                                                | Linear                                | 65.8 K | train | 0    
+97  | model.transformer.enc_output.2                                                | Linear                                | 65.8 K | train | 0    
+98  | model.transformer.enc_output.3                                                | Linear                                | 65.8 K | train | 0    
+99  | model.transformer.enc_output.4                                                | Linear                                | 65.8 K | train | 0    
+100 | model.transformer.enc_output.5                                                | Linear                                | 65.8 K | train | 0    
+101 | model.transformer.enc_output.6                                                | Linear                                | 65.8 K | train | 0    
+102 | model.transformer.enc_output.7                                                | Linear                                | 65.8 K | train | 0    
+103 | model.transformer.enc_output.8                                                | Linear                                | 65.8 K | train | 0    
+104 | model.transformer.enc_output.9                                                | Linear                                | 65.8 K | train | 0    
+105 | model.transformer.enc_output.10                                               | Linear                                | 65.8 K | train | 0    
+106 | model.transformer.enc_output.11                                               | Linear                                | 65.8 K | train | 0    
+107 | model.transformer.enc_output.12                                               | Linear                                | 65.8 K | train | 0    
+108 | model.transformer.enc_output_norm                                             | ModuleList                            | 6.7 K  | train | 0    
+109 | model.transformer.enc_output_norm.0                                           | LayerNorm                             | 512    | train | 0    
+110 | model.transformer.enc_output_norm.1                                           | LayerNorm                             | 512    | train | 0    
+111 | model.transformer.enc_output_norm.2                                           | LayerNorm                             | 512    | train | 0    
+112 | model.transformer.enc_output_norm.3                                           | LayerNorm                             | 512    | train | 0    
+113 | model.transformer.enc_output_norm.4                                           | LayerNorm                             | 512    | train | 0    
+114 | model.transformer.enc_output_norm.5                                           | LayerNorm                             | 512    | train | 0    
+115 | model.transformer.enc_output_norm.6                                           | LayerNorm                             | 512    | train | 0    
+116 | model.transformer.enc_output_norm.7                                           | LayerNorm                             | 512    | train | 0    
+117 | model.transformer.enc_output_norm.8                                           | LayerNorm                             | 512    | train | 0    
+118 | model.transformer.enc_output_norm.9                                           | LayerNorm                             | 512    | train | 0    
+119 | model.transformer.enc_output_norm.10                                          | LayerNorm                             | 512    | train | 0    
+120 | model.transformer.enc_output_norm.11                                          | LayerNorm                             | 512    | train | 0    
+121 | model.transformer.enc_output_norm.12                                          | LayerNorm                             | 512    | train | 0    
+122 | model.transformer.enc_out_bbox_embed                                          | ModuleList                            | 1.7 M  | train | 0    
+123 | model.transformer.enc_out_bbox_embed.0                                        | MLP                                   | 132 K  | train | 0    
+124 | model.transformer.enc_out_bbox_embed.0.layers                                 | ModuleList                            | 132 K  | train | 0    
+125 | model.transformer.enc_out_bbox_embed.0.layers.0                               | Linear                                | 65.8 K | train | 0    
+126 | model.transformer.enc_out_bbox_embed.0.layers.1                               | Linear                                | 65.8 K | train | 0    
+127 | model.transformer.enc_out_bbox_embed.0.layers.2                               | Linear                                | 1.0 K  | train | 0    
+128 | model.transformer.enc_out_bbox_embed.1                                        | MLP                                   | 132 K  | train | 0    
+129 | model.transformer.enc_out_bbox_embed.1.layers                                 | ModuleList                            | 132 K  | train | 0    
+130 | model.transformer.enc_out_bbox_embed.1.layers.0                               | Linear                                | 65.8 K | train | 0    
+131 | model.transformer.enc_out_bbox_embed.1.layers.1                               | Linear                                | 65.8 K | train | 0    
+132 | model.transformer.enc_out_bbox_embed.1.layers.2                               | Linear                                | 1.0 K  | train | 0    
+133 | model.transformer.enc_out_bbox_embed.2                                        | MLP                                   | 132 K  | train | 0    
+134 | model.transformer.enc_out_bbox_embed.2.layers                                 | ModuleList                            | 132 K  | train | 0    
+135 | model.transformer.enc_out_bbox_embed.2.layers.0                               | Linear                                | 65.8 K | train | 0    
+136 | model.transformer.enc_out_bbox_embed.2.layers.1                               | Linear                                | 65.8 K | train | 0    
+137 | model.transformer.enc_out_bbox_embed.2.layers.2                               | Linear                                | 1.0 K  | train | 0    
+138 | model.transformer.enc_out_bbox_embed.3                                        | MLP                                   | 132 K  | train | 0    
+139 | model.transformer.enc_out_bbox_embed.3.layers                                 | ModuleList                            | 132 K  | train | 0    
+140 | model.transformer.enc_out_bbox_embed.3.layers.0                               | Linear                                | 65.8 K | train | 0    
+141 | model.transformer.enc_out_bbox_embed.3.layers.1                               | Linear                                | 65.8 K | train | 0    
+142 | model.transformer.enc_out_bbox_embed.3.layers.2                               | Linear                                | 1.0 K  | train | 0    
+143 | model.transformer.enc_out_bbox_embed.4                                        | MLP                                   | 132 K  | train | 0    
+144 | model.transformer.enc_out_bbox_embed.4.layers                                 | ModuleList                            | 132 K  | train | 0    
+145 | model.transformer.enc_out_bbox_embed.4.layers.0                               | Linear                                | 65.8 K | train | 0    
+146 | model.transformer.enc_out_bbox_embed.4.layers.1                               | Linear                                | 65.8 K | train | 0    
+147 | model.transformer.enc_out_bbox_embed.4.layers.2                               | Linear                                | 1.0 K  | train | 0    
+148 | model.transformer.enc_out_bbox_embed.5                                        | MLP                                   | 132 K  | train | 0    
+149 | model.transformer.enc_out_bbox_embed.5.layers                                 | ModuleList                            | 132 K  | train | 0    
+150 | model.transformer.enc_out_bbox_embed.5.layers.0                               | Linear                                | 65.8 K | train | 0    
+151 | model.transformer.enc_out_bbox_embed.5.layers.1                               | Linear                                | 65.8 K | train | 0    
+152 | model.transformer.enc_out_bbox_embed.5.layers.2                               | Linear                                | 1.0 K  | train | 0    
+153 | model.transformer.enc_out_bbox_embed.6                                        | MLP                                   | 132 K  | train | 0    
+154 | model.transformer.enc_out_bbox_embed.6.layers                                 | ModuleList                            | 132 K  | train | 0    
+155 | model.transformer.enc_out_bbox_embed.6.layers.0                               | Linear                                | 65.8 K | train | 0    
+156 | model.transformer.enc_out_bbox_embed.6.layers.1                               | Linear                                | 65.8 K | train | 0    
+157 | model.transformer.enc_out_bbox_embed.6.layers.2                               | Linear                                | 1.0 K  | train | 0    
+158 | model.transformer.enc_out_bbox_embed.7                                        | MLP                                   | 132 K  | train | 0    
+159 | model.transformer.enc_out_bbox_embed.7.layers                                 | ModuleList                            | 132 K  | train | 0    
+160 | model.transformer.enc_out_bbox_embed.7.layers.0                               | Linear                                | 65.8 K | train | 0    
+161 | model.transformer.enc_out_bbox_embed.7.layers.1                               | Linear                                | 65.8 K | train | 0    
+162 | model.transformer.enc_out_bbox_embed.7.layers.2                               | Linear                                | 1.0 K  | train | 0    
+163 | model.transformer.enc_out_bbox_embed.8                                        | MLP                                   | 132 K  | train | 0    
+164 | model.transformer.enc_out_bbox_embed.8.layers                                 | ModuleList                            | 132 K  | train | 0    
+165 | model.transformer.enc_out_bbox_embed.8.layers.0                               | Linear                                | 65.8 K | train | 0    
+166 | model.transformer.enc_out_bbox_embed.8.layers.1                               | Linear                                | 65.8 K | train | 0    
+167 | model.transformer.enc_out_bbox_embed.8.layers.2                               | Linear                                | 1.0 K  | train | 0    
+168 | model.transformer.enc_out_bbox_embed.9                                        | MLP                                   | 132 K  | train | 0    
+169 | model.transformer.enc_out_bbox_embed.9.layers                                 | ModuleList                            | 132 K  | train | 0    
+170 | model.transformer.enc_out_bbox_embed.9.layers.0                               | Linear                                | 65.8 K | train | 0    
+171 | model.transformer.enc_out_bbox_embed.9.layers.1                               | Linear                                | 65.8 K | train | 0    
+172 | model.transformer.enc_out_bbox_embed.9.layers.2                               | Linear                                | 1.0 K  | train | 0    
+173 | model.transformer.enc_out_bbox_embed.10                                       | MLP                                   | 132 K  | train | 0    
+174 | model.transformer.enc_out_bbox_embed.10.layers                                | ModuleList                            | 132 K  | train | 0    
+175 | model.transformer.enc_out_bbox_embed.10.layers.0                              | Linear                                | 65.8 K | train | 0    
+176 | model.transformer.enc_out_bbox_embed.10.layers.1                              | Linear                                | 65.8 K | train | 0    
+177 | model.transformer.enc_out_bbox_embed.10.layers.2                              | Linear                                | 1.0 K  | train | 0    
+178 | model.transformer.enc_out_bbox_embed.11                                       | MLP                                   | 132 K  | train | 0    
+179 | model.transformer.enc_out_bbox_embed.11.layers                                | ModuleList                            | 132 K  | train | 0    
+180 | model.transformer.enc_out_bbox_embed.11.layers.0                              | Linear                                | 65.8 K | train | 0    
+181 | model.transformer.enc_out_bbox_embed.11.layers.1                              | Linear                                | 65.8 K | train | 0    
+182 | model.transformer.enc_out_bbox_embed.11.layers.2                              | Linear                                | 1.0 K  | train | 0    
+183 | model.transformer.enc_out_bbox_embed.12                                       | MLP                                   | 132 K  | train | 0    
+184 | model.transformer.enc_out_bbox_embed.12.layers                                | ModuleList                            | 132 K  | train | 0    
+185 | model.transformer.enc_out_bbox_embed.12.layers.0                              | Linear                                | 65.8 K | train | 0    
+186 | model.transformer.enc_out_bbox_embed.12.layers.1                              | Linear                                | 65.8 K | train | 0    
+187 | model.transformer.enc_out_bbox_embed.12.layers.2                              | Linear                                | 1.0 K  | train | 0    
+188 | model.transformer.enc_out_class_embed                                         | ModuleList                            | 10.0 K | train | 0    
+189 | model.transformer.enc_out_class_embed.0                                       | Linear                                | 771    | train | 0    
+190 | model.transformer.enc_out_class_embed.1                                       | Linear                                | 771    | train | 0    
+191 | model.transformer.enc_out_class_embed.2                                       | Linear                                | 771    | train | 0    
+192 | model.transformer.enc_out_class_embed.3                                       | Linear                                | 771    | train | 0    
+193 | model.transformer.enc_out_class_embed.4                                       | Linear                                | 771    | train | 0    
+194 | model.transformer.enc_out_class_embed.5                                       | Linear                                | 771    | train | 0    
+195 | model.transformer.enc_out_class_embed.6                                       | Linear                                | 771    | train | 0    
+196 | model.transformer.enc_out_class_embed.7                                       | Linear                                | 771    | train | 0    
+197 | model.transformer.enc_out_class_embed.8                                       | Linear                                | 771    | train | 0    
+198 | model.transformer.enc_out_class_embed.9                                       | Linear                                | 771    | train | 0    
+199 | model.transformer.enc_out_class_embed.10                                      | Linear                                | 771    | train | 0    
+200 | model.transformer.enc_out_class_embed.11                                      | Linear                                | 771    | train | 0    
+201 | model.transformer.enc_out_class_embed.12                                      | Linear                                | 771    | train | 0    
+202 | model.class_embed                                                             | Linear                                | 771    | train | 0    
+203 | model.bbox_embed                                                              | MLP                                   | 132 K  | train | 0    
+204 | model.bbox_embed.layers                                                       | ModuleList                            | 132 K  | train | 0    
+205 | model.bbox_embed.layers.0                                                     | Linear                                | 65.8 K | train | 0    
+206 | model.bbox_embed.layers.1                                                     | Linear                                | 65.8 K | train | 0    
+207 | model.bbox_embed.layers.2                                                     | Linear                                | 1.0 K  | train | 0    
+208 | model.segmentation_head                                                       | SegmentationHead                      | 1.0 M  | train | 0    
+209 | model.segmentation_head.blocks                                                | ModuleList                            | 344 K  | train | 0    
+210 | model.segmentation_head.blocks.0                                              | DepthwiseConvBlock                    | 68.9 K | train | 0    
+211 | model.segmentation_head.blocks.0.dwconv                                       | Conv2d                                | 2.6 K  | train | 0    
+212 | model.segmentation_head.blocks.0.norm                                         | LayerNorm                             | 512    | train | 0    
+213 | model.segmentation_head.blocks.0.pwconv1                                      | Linear                                | 65.8 K | train | 0    
+214 | model.segmentation_head.blocks.0.act                                          | GELU                                  | 0      | train | 0    
+215 | model.segmentation_head.blocks.1                                              | DepthwiseConvBlock                    | 68.9 K | train | 0    
+216 | model.segmentation_head.blocks.1.dwconv                                       | Conv2d                                | 2.6 K  | train | 0    
+217 | model.segmentation_head.blocks.1.norm                                         | LayerNorm                             | 512    | train | 0    
+218 | model.segmentation_head.blocks.1.pwconv1                                      | Linear                                | 65.8 K | train | 0    
+219 | model.segmentation_head.blocks.1.act                                          | GELU                                  | 0      | train | 0    
+220 | model.segmentation_head.blocks.2                                              | DepthwiseConvBlock                    | 68.9 K | train | 0    
+221 | model.segmentation_head.blocks.2.dwconv                                       | Conv2d                                | 2.6 K  | train | 0    
+222 | model.segmentation_head.blocks.2.norm                                         | LayerNorm                             | 512    | train | 0    
+223 | model.segmentation_head.blocks.2.pwconv1                                      | Linear                                | 65.8 K | train | 0    
+224 | model.segmentation_head.blocks.2.act                                          | GELU                                  | 0      | train | 0    
+225 | model.segmentation_head.blocks.3                                              | DepthwiseConvBlock                    | 68.9 K | train | 0    
+226 | model.segmentation_head.blocks.3.dwconv                                       | Conv2d                                | 2.6 K  | train | 0    
+227 | model.segmentation_head.blocks.3.norm                                         | LayerNorm                             | 512    | train | 0    
+228 | model.segmentation_head.blocks.3.pwconv1                                      | Linear                                | 65.8 K | train | 0    
+229 | model.segmentation_head.blocks.3.act                                          | GELU                                  | 0      | train | 0    
+230 | model.segmentation_head.blocks.4                                              | DepthwiseConvBlock                    | 68.9 K | train | 0    
+231 | model.segmentation_head.blocks.4.dwconv                                       | Conv2d                                | 2.6 K  | train | 0    
+232 | model.segmentation_head.blocks.4.norm                                         | LayerNorm                             | 512    | train | 0    
+233 | model.segmentation_head.blocks.4.pwconv1                                      | Linear                                | 65.8 K | train | 0    
+234 | model.segmentation_head.blocks.4.act                                          | GELU                                  | 0      | train | 0    
+235 | model.segmentation_head.spatial_features_proj                                 | Conv2d                                | 65.8 K | train | 0    
+236 | model.segmentation_head.query_features_block                                  | MLPBlock                              | 526 K  | train | 0    
+237 | model.segmentation_head.query_features_block.norm_in                          | LayerNorm                             | 512    | train | 0    
+238 | model.segmentation_head.query_features_block.layers                           | ModuleList                            | 525 K  | train | 0    
+239 | model.segmentation_head.query_features_block.layers.0                         | Linear                                | 263 K  | train | 0    
+240 | model.segmentation_head.query_features_block.layers.1                         | GELU                                  | 0      | train | 0    
+241 | model.segmentation_head.query_features_block.layers.2                         | Linear                                | 262 K  | train | 0    
+242 | model.segmentation_head.query_features_proj                                   | Linear                                | 65.8 K | train | 0    
+243 | model.refpoint_embed                                                          | Embedding                             | 10.4 K | train | 0    
+244 | model.query_feat                                                              | Embedding                             | 665 K  | train | 0    
+245 | model.backbone                                                                | Joiner                                | 23.4 M | train | 0    
+246 | model.backbone.0                                                              | Backbone                              | 23.4 M | train | 0    
+247 | model.backbone.0.encoder                                                      | DinoV2                                | 22.0 M | train | 0    
+248 | model.backbone.0.encoder.encoder                                              | WindowedDinov2WithRegistersBackbone   | 22.0 M | train | 0    
+249 | model.backbone.0.encoder.encoder.embeddings                                   | WindowedDinov2WithRegistersEmbeddings | 665 K  | train | 0    
+250 | model.backbone.0.encoder.encoder.embeddings.patch_embeddings                  | Dinov2WithRegistersPatchEmbeddings    | 166 K  | train | 0    
+251 | model.backbone.0.encoder.encoder.embeddings.patch_embeddings.projection       | Conv2d                                | 166 K  | train | 0    
+252 | model.backbone.0.encoder.encoder.embeddings.dropout                           | Dropout                               | 0      | train | 0    
+253 | model.backbone.0.encoder.encoder.encoder                                      | WindowedDinov2WithRegistersEncoder    | 21.3 M | train | 0    
+254 | model.backbone.0.encoder.encoder.encoder.layer                                | ModuleList                            | 21.3 M | train | 0    
+255 | model.backbone.0.encoder.encoder.encoder.layer.0                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+256 | model.backbone.0.encoder.encoder.encoder.layer.0.norm1                        | LayerNorm                             | 768    | train | 0    
+257 | model.backbone.0.encoder.encoder.encoder.layer.0.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+258 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+259 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.attention.query    | Linear                                | 147 K  | train | 0    
+260 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.attention.key      | Linear                                | 147 K  | train | 0    
+261 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.attention.value    | Linear                                | 147 K  | train | 0    
+262 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+263 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+264 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.output.dense       | Linear                                | 147 K  | train | 0    
+265 | model.backbone.0.encoder.encoder.encoder.layer.0.attention.output.dropout     | Dropout                               | 0      | train | 0    
+266 | model.backbone.0.encoder.encoder.encoder.layer.0.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+267 | model.backbone.0.encoder.encoder.encoder.layer.0.drop_path                    | Identity                              | 0      | train | 0    
+268 | model.backbone.0.encoder.encoder.encoder.layer.0.norm2                        | LayerNorm                             | 768    | train | 0    
+269 | model.backbone.0.encoder.encoder.encoder.layer.0.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+270 | model.backbone.0.encoder.encoder.encoder.layer.0.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+271 | model.backbone.0.encoder.encoder.encoder.layer.0.mlp.activation               | GELUActivation                        | 0      | train | 0    
+272 | model.backbone.0.encoder.encoder.encoder.layer.0.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+273 | model.backbone.0.encoder.encoder.encoder.layer.0.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+274 | model.backbone.0.encoder.encoder.encoder.layer.1                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+275 | model.backbone.0.encoder.encoder.encoder.layer.1.norm1                        | LayerNorm                             | 768    | train | 0    
+276 | model.backbone.0.encoder.encoder.encoder.layer.1.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+277 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+278 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.attention.query    | Linear                                | 147 K  | train | 0    
+279 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.attention.key      | Linear                                | 147 K  | train | 0    
+280 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.attention.value    | Linear                                | 147 K  | train | 0    
+281 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+282 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+283 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.output.dense       | Linear                                | 147 K  | train | 0    
+284 | model.backbone.0.encoder.encoder.encoder.layer.1.attention.output.dropout     | Dropout                               | 0      | train | 0    
+285 | model.backbone.0.encoder.encoder.encoder.layer.1.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+286 | model.backbone.0.encoder.encoder.encoder.layer.1.drop_path                    | Identity                              | 0      | train | 0    
+287 | model.backbone.0.encoder.encoder.encoder.layer.1.norm2                        | LayerNorm                             | 768    | train | 0    
+288 | model.backbone.0.encoder.encoder.encoder.layer.1.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+289 | model.backbone.0.encoder.encoder.encoder.layer.1.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+290 | model.backbone.0.encoder.encoder.encoder.layer.1.mlp.activation               | GELUActivation                        | 0      | train | 0    
+291 | model.backbone.0.encoder.encoder.encoder.layer.1.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+292 | model.backbone.0.encoder.encoder.encoder.layer.1.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+293 | model.backbone.0.encoder.encoder.encoder.layer.2                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+294 | model.backbone.0.encoder.encoder.encoder.layer.2.norm1                        | LayerNorm                             | 768    | train | 0    
+295 | model.backbone.0.encoder.encoder.encoder.layer.2.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+296 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+297 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.attention.query    | Linear                                | 147 K  | train | 0    
+298 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.attention.key      | Linear                                | 147 K  | train | 0    
+299 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.attention.value    | Linear                                | 147 K  | train | 0    
+300 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+301 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+302 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.output.dense       | Linear                                | 147 K  | train | 0    
+303 | model.backbone.0.encoder.encoder.encoder.layer.2.attention.output.dropout     | Dropout                               | 0      | train | 0    
+304 | model.backbone.0.encoder.encoder.encoder.layer.2.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+305 | model.backbone.0.encoder.encoder.encoder.layer.2.drop_path                    | Identity                              | 0      | train | 0    
+306 | model.backbone.0.encoder.encoder.encoder.layer.2.norm2                        | LayerNorm                             | 768    | train | 0    
+307 | model.backbone.0.encoder.encoder.encoder.layer.2.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+308 | model.backbone.0.encoder.encoder.encoder.layer.2.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+309 | model.backbone.0.encoder.encoder.encoder.layer.2.mlp.activation               | GELUActivation                        | 0      | train | 0    
+310 | model.backbone.0.encoder.encoder.encoder.layer.2.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+311 | model.backbone.0.encoder.encoder.encoder.layer.2.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+312 | model.backbone.0.encoder.encoder.encoder.layer.3                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+313 | model.backbone.0.encoder.encoder.encoder.layer.3.norm1                        | LayerNorm                             | 768    | train | 0    
+314 | model.backbone.0.encoder.encoder.encoder.layer.3.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+315 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+316 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.attention.query    | Linear                                | 147 K  | train | 0    
+317 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.attention.key      | Linear                                | 147 K  | train | 0    
+318 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.attention.value    | Linear                                | 147 K  | train | 0    
+319 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+320 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+321 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.output.dense       | Linear                                | 147 K  | train | 0    
+322 | model.backbone.0.encoder.encoder.encoder.layer.3.attention.output.dropout     | Dropout                               | 0      | train | 0    
+323 | model.backbone.0.encoder.encoder.encoder.layer.3.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+324 | model.backbone.0.encoder.encoder.encoder.layer.3.drop_path                    | Identity                              | 0      | train | 0    
+325 | model.backbone.0.encoder.encoder.encoder.layer.3.norm2                        | LayerNorm                             | 768    | train | 0    
+326 | model.backbone.0.encoder.encoder.encoder.layer.3.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+327 | model.backbone.0.encoder.encoder.encoder.layer.3.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+328 | model.backbone.0.encoder.encoder.encoder.layer.3.mlp.activation               | GELUActivation                        | 0      | train | 0    
+329 | model.backbone.0.encoder.encoder.encoder.layer.3.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+330 | model.backbone.0.encoder.encoder.encoder.layer.3.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+331 | model.backbone.0.encoder.encoder.encoder.layer.4                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+332 | model.backbone.0.encoder.encoder.encoder.layer.4.norm1                        | LayerNorm                             | 768    | train | 0    
+333 | model.backbone.0.encoder.encoder.encoder.layer.4.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+334 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+335 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.attention.query    | Linear                                | 147 K  | train | 0    
+336 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.attention.key      | Linear                                | 147 K  | train | 0    
+337 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.attention.value    | Linear                                | 147 K  | train | 0    
+338 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+339 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+340 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.output.dense       | Linear                                | 147 K  | train | 0    
+341 | model.backbone.0.encoder.encoder.encoder.layer.4.attention.output.dropout     | Dropout                               | 0      | train | 0    
+342 | model.backbone.0.encoder.encoder.encoder.layer.4.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+343 | model.backbone.0.encoder.encoder.encoder.layer.4.drop_path                    | Identity                              | 0      | train | 0    
+344 | model.backbone.0.encoder.encoder.encoder.layer.4.norm2                        | LayerNorm                             | 768    | train | 0    
+345 | model.backbone.0.encoder.encoder.encoder.layer.4.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+346 | model.backbone.0.encoder.encoder.encoder.layer.4.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+347 | model.backbone.0.encoder.encoder.encoder.layer.4.mlp.activation               | GELUActivation                        | 0      | train | 0    
+348 | model.backbone.0.encoder.encoder.encoder.layer.4.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+349 | model.backbone.0.encoder.encoder.encoder.layer.4.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+350 | model.backbone.0.encoder.encoder.encoder.layer.5                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+351 | model.backbone.0.encoder.encoder.encoder.layer.5.norm1                        | LayerNorm                             | 768    | train | 0    
+352 | model.backbone.0.encoder.encoder.encoder.layer.5.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+353 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+354 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.attention.query    | Linear                                | 147 K  | train | 0    
+355 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.attention.key      | Linear                                | 147 K  | train | 0    
+356 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.attention.value    | Linear                                | 147 K  | train | 0    
+357 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+358 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+359 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.output.dense       | Linear                                | 147 K  | train | 0    
+360 | model.backbone.0.encoder.encoder.encoder.layer.5.attention.output.dropout     | Dropout                               | 0      | train | 0    
+361 | model.backbone.0.encoder.encoder.encoder.layer.5.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+362 | model.backbone.0.encoder.encoder.encoder.layer.5.drop_path                    | Identity                              | 0      | train | 0    
+363 | model.backbone.0.encoder.encoder.encoder.layer.5.norm2                        | LayerNorm                             | 768    | train | 0    
+364 | model.backbone.0.encoder.encoder.encoder.layer.5.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+365 | model.backbone.0.encoder.encoder.encoder.layer.5.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+366 | model.backbone.0.encoder.encoder.encoder.layer.5.mlp.activation               | GELUActivation                        | 0      | train | 0    
+367 | model.backbone.0.encoder.encoder.encoder.layer.5.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+368 | model.backbone.0.encoder.encoder.encoder.layer.5.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+369 | model.backbone.0.encoder.encoder.encoder.layer.6                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+370 | model.backbone.0.encoder.encoder.encoder.layer.6.norm1                        | LayerNorm                             | 768    | train | 0    
+371 | model.backbone.0.encoder.encoder.encoder.layer.6.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+372 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+373 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.attention.query    | Linear                                | 147 K  | train | 0    
+374 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.attention.key      | Linear                                | 147 K  | train | 0    
+375 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.attention.value    | Linear                                | 147 K  | train | 0    
+376 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+377 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+378 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.output.dense       | Linear                                | 147 K  | train | 0    
+379 | model.backbone.0.encoder.encoder.encoder.layer.6.attention.output.dropout     | Dropout                               | 0      | train | 0    
+380 | model.backbone.0.encoder.encoder.encoder.layer.6.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+381 | model.backbone.0.encoder.encoder.encoder.layer.6.drop_path                    | Identity                              | 0      | train | 0    
+382 | model.backbone.0.encoder.encoder.encoder.layer.6.norm2                        | LayerNorm                             | 768    | train | 0    
+383 | model.backbone.0.encoder.encoder.encoder.layer.6.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+384 | model.backbone.0.encoder.encoder.encoder.layer.6.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+385 | model.backbone.0.encoder.encoder.encoder.layer.6.mlp.activation               | GELUActivation                        | 0      | train | 0    
+386 | model.backbone.0.encoder.encoder.encoder.layer.6.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+387 | model.backbone.0.encoder.encoder.encoder.layer.6.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+388 | model.backbone.0.encoder.encoder.encoder.layer.7                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+389 | model.backbone.0.encoder.encoder.encoder.layer.7.norm1                        | LayerNorm                             | 768    | train | 0    
+390 | model.backbone.0.encoder.encoder.encoder.layer.7.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+391 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+392 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.attention.query    | Linear                                | 147 K  | train | 0    
+393 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.attention.key      | Linear                                | 147 K  | train | 0    
+394 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.attention.value    | Linear                                | 147 K  | train | 0    
+395 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+396 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+397 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.output.dense       | Linear                                | 147 K  | train | 0    
+398 | model.backbone.0.encoder.encoder.encoder.layer.7.attention.output.dropout     | Dropout                               | 0      | train | 0    
+399 | model.backbone.0.encoder.encoder.encoder.layer.7.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+400 | model.backbone.0.encoder.encoder.encoder.layer.7.drop_path                    | Identity                              | 0      | train | 0    
+401 | model.backbone.0.encoder.encoder.encoder.layer.7.norm2                        | LayerNorm                             | 768    | train | 0    
+402 | model.backbone.0.encoder.encoder.encoder.layer.7.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+403 | model.backbone.0.encoder.encoder.encoder.layer.7.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+404 | model.backbone.0.encoder.encoder.encoder.layer.7.mlp.activation               | GELUActivation                        | 0      | train | 0    
+405 | model.backbone.0.encoder.encoder.encoder.layer.7.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+406 | model.backbone.0.encoder.encoder.encoder.layer.7.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+407 | model.backbone.0.encoder.encoder.encoder.layer.8                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+408 | model.backbone.0.encoder.encoder.encoder.layer.8.norm1                        | LayerNorm                             | 768    | train | 0    
+409 | model.backbone.0.encoder.encoder.encoder.layer.8.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+410 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+411 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.attention.query    | Linear                                | 147 K  | train | 0    
+412 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.attention.key      | Linear                                | 147 K  | train | 0    
+413 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.attention.value    | Linear                                | 147 K  | train | 0    
+414 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+415 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+416 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.output.dense       | Linear                                | 147 K  | train | 0    
+417 | model.backbone.0.encoder.encoder.encoder.layer.8.attention.output.dropout     | Dropout                               | 0      | train | 0    
+418 | model.backbone.0.encoder.encoder.encoder.layer.8.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+419 | model.backbone.0.encoder.encoder.encoder.layer.8.drop_path                    | Identity                              | 0      | train | 0    
+420 | model.backbone.0.encoder.encoder.encoder.layer.8.norm2                        | LayerNorm                             | 768    | train | 0    
+421 | model.backbone.0.encoder.encoder.encoder.layer.8.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+422 | model.backbone.0.encoder.encoder.encoder.layer.8.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+423 | model.backbone.0.encoder.encoder.encoder.layer.8.mlp.activation               | GELUActivation                        | 0      | train | 0    
+424 | model.backbone.0.encoder.encoder.encoder.layer.8.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+425 | model.backbone.0.encoder.encoder.encoder.layer.8.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+426 | model.backbone.0.encoder.encoder.encoder.layer.9                              | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+427 | model.backbone.0.encoder.encoder.encoder.layer.9.norm1                        | LayerNorm                             | 768    | train | 0    
+428 | model.backbone.0.encoder.encoder.encoder.layer.9.attention                    | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+429 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.attention          | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+430 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.attention.query    | Linear                                | 147 K  | train | 0    
+431 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.attention.key      | Linear                                | 147 K  | train | 0    
+432 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.attention.value    | Linear                                | 147 K  | train | 0    
+433 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.attention.dropout  | Dropout                               | 0      | train | 0    
+434 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.output             | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+435 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.output.dense       | Linear                                | 147 K  | train | 0    
+436 | model.backbone.0.encoder.encoder.encoder.layer.9.attention.output.dropout     | Dropout                               | 0      | train | 0    
+437 | model.backbone.0.encoder.encoder.encoder.layer.9.layer_scale1                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+438 | model.backbone.0.encoder.encoder.encoder.layer.9.drop_path                    | Identity                              | 0      | train | 0    
+439 | model.backbone.0.encoder.encoder.encoder.layer.9.norm2                        | LayerNorm                             | 768    | train | 0    
+440 | model.backbone.0.encoder.encoder.encoder.layer.9.mlp                          | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+441 | model.backbone.0.encoder.encoder.encoder.layer.9.mlp.fc1                      | Linear                                | 591 K  | train | 0    
+442 | model.backbone.0.encoder.encoder.encoder.layer.9.mlp.activation               | GELUActivation                        | 0      | train | 0    
+443 | model.backbone.0.encoder.encoder.encoder.layer.9.mlp.fc2                      | Linear                                | 590 K  | train | 0    
+444 | model.backbone.0.encoder.encoder.encoder.layer.9.layer_scale2                 | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+445 | model.backbone.0.encoder.encoder.encoder.layer.10                             | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+446 | model.backbone.0.encoder.encoder.encoder.layer.10.norm1                       | LayerNorm                             | 768    | train | 0    
+447 | model.backbone.0.encoder.encoder.encoder.layer.10.attention                   | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+448 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.attention         | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+449 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.attention.query   | Linear                                | 147 K  | train | 0    
+450 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.attention.key     | Linear                                | 147 K  | train | 0    
+451 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.attention.value   | Linear                                | 147 K  | train | 0    
+452 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.attention.dropout | Dropout                               | 0      | train | 0    
+453 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.output            | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+454 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.output.dense      | Linear                                | 147 K  | train | 0    
+455 | model.backbone.0.encoder.encoder.encoder.layer.10.attention.output.dropout    | Dropout                               | 0      | train | 0    
+456 | model.backbone.0.encoder.encoder.encoder.layer.10.layer_scale1                | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+457 | model.backbone.0.encoder.encoder.encoder.layer.10.drop_path                   | Identity                              | 0      | train | 0    
+458 | model.backbone.0.encoder.encoder.encoder.layer.10.norm2                       | LayerNorm                             | 768    | train | 0    
+459 | model.backbone.0.encoder.encoder.encoder.layer.10.mlp                         | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+460 | model.backbone.0.encoder.encoder.encoder.layer.10.mlp.fc1                     | Linear                                | 591 K  | train | 0    
+461 | model.backbone.0.encoder.encoder.encoder.layer.10.mlp.activation              | GELUActivation                        | 0      | train | 0    
+462 | model.backbone.0.encoder.encoder.encoder.layer.10.mlp.fc2                     | Linear                                | 590 K  | train | 0    
+463 | model.backbone.0.encoder.encoder.encoder.layer.10.layer_scale2                | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+464 | model.backbone.0.encoder.encoder.encoder.layer.11                             | WindowedDinov2WithRegistersLayer      | 1.8 M  | train | 0    
+465 | model.backbone.0.encoder.encoder.encoder.layer.11.norm1                       | LayerNorm                             | 768    | train | 0    
+466 | model.backbone.0.encoder.encoder.encoder.layer.11.attention                   | Dinov2WithRegistersSdpaAttention      | 591 K  | train | 0    
+467 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.attention         | Dinov2WithRegistersSdpaSelfAttention  | 443 K  | train | 0    
+468 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.attention.query   | Linear                                | 147 K  | train | 0    
+469 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.attention.key     | Linear                                | 147 K  | train | 0    
+470 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.attention.value   | Linear                                | 147 K  | train | 0    
+471 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.attention.dropout | Dropout                               | 0      | train | 0    
+472 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.output            | Dinov2WithRegistersSelfOutput         | 147 K  | train | 0    
+473 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.output.dense      | Linear                                | 147 K  | train | 0    
+474 | model.backbone.0.encoder.encoder.encoder.layer.11.attention.output.dropout    | Dropout                               | 0      | train | 0    
+475 | model.backbone.0.encoder.encoder.encoder.layer.11.layer_scale1                | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+476 | model.backbone.0.encoder.encoder.encoder.layer.11.drop_path                   | Identity                              | 0      | train | 0    
+477 | model.backbone.0.encoder.encoder.encoder.layer.11.norm2                       | LayerNorm                             | 768    | train | 0    
+478 | model.backbone.0.encoder.encoder.encoder.layer.11.mlp                         | Dinov2WithRegistersMLP                | 1.2 M  | train | 0    
+479 | model.backbone.0.encoder.encoder.encoder.layer.11.mlp.fc1                     | Linear                                | 591 K  | train | 0    
+480 | model.backbone.0.encoder.encoder.encoder.layer.11.mlp.activation              | GELUActivation                        | 0      | train | 0    
+481 | model.backbone.0.encoder.encoder.encoder.layer.11.mlp.fc2                     | Linear                                | 590 K  | train | 0    
+482 | model.backbone.0.encoder.encoder.encoder.layer.11.layer_scale2                | Dinov2WithRegistersLayerScale         | 384    | train | 0    
+483 | model.backbone.0.encoder.encoder.layernorm                                    | LayerNorm                             | 768    | train | 0    
+484 | model.backbone.0.projector                                                    | MultiScaleProjector                   | 1.4 M  | train | 0    
+485 | model.backbone.0.projector.stages_sampling                                    | ModuleList                            | 0      | train | 0    
+486 | model.backbone.0.projector.stages_sampling.0                                  | ModuleList                            | 0      | train | 0    
+487 | model.backbone.0.projector.stages_sampling.0.0                                | Sequential                            | 0      | train | 0    
+488 | model.backbone.0.projector.stages_sampling.0.1                                | Sequential                            | 0      | train | 0    
+489 | model.backbone.0.projector.stages_sampling.0.2                                | Sequential                            | 0      | train | 0    
+490 | model.backbone.0.projector.stages_sampling.0.3                                | Sequential                            | 0      | train | 0    
+491 | model.backbone.0.projector.stages                                             | ModuleList                            | 1.4 M  | train | 0    
+492 | model.backbone.0.projector.stages.0                                           | Sequential                            | 1.4 M  | train | 0    
+493 | model.backbone.0.projector.stages.0.0                                         | C2f                                   | 1.4 M  | train | 0    
+494 | model.backbone.0.projector.stages.0.0.cv1                                     | ConvX                                 | 393 K  | train | 0    
+495 | model.backbone.0.projector.stages.0.0.cv1.conv                                | Conv2d                                | 393 K  | train | 0    
+496 | model.backbone.0.projector.stages.0.0.cv1.bn                                  | LayerNorm                             | 512    | train | 0    
+497 | model.backbone.0.projector.stages.0.0.cv1.act                                 | SiLU                                  | 0      | train | 0    
+498 | model.backbone.0.projector.stages.0.0.cv2                                     | ConvX                                 | 164 K  | train | 0    
+499 | model.backbone.0.projector.stages.0.0.cv2.conv                                | Conv2d                                | 163 K  | train | 0    
+500 | model.backbone.0.projector.stages.0.0.cv2.bn                                  | LayerNorm                             | 512    | train | 0    
+501 | model.backbone.0.projector.stages.0.0.cv2.act                                 | SiLU                                  | 0      | train | 0    
+502 | model.backbone.0.projector.stages.0.0.m                                       | ModuleList                            | 886 K  | train | 0    
+503 | model.backbone.0.projector.stages.0.0.m.0                                     | Bottleneck                            | 295 K  | train | 0    
+504 | model.backbone.0.projector.stages.0.0.m.0.cv1                                 | ConvX                                 | 147 K  | train | 0    
+505 | model.backbone.0.projector.stages.0.0.m.0.cv1.conv                            | Conv2d                                | 147 K  | train | 0    
+506 | model.backbone.0.projector.stages.0.0.m.0.cv1.bn                              | LayerNorm                             | 256    | train | 0    
+507 | model.backbone.0.projector.stages.0.0.m.0.cv1.act                             | SiLU                                  | 0      | train | 0    
+508 | model.backbone.0.projector.stages.0.0.m.0.cv2                                 | ConvX                                 | 147 K  | train | 0    
+509 | model.backbone.0.projector.stages.0.0.m.0.cv2.conv                            | Conv2d                                | 147 K  | train | 0    
+510 | model.backbone.0.projector.stages.0.0.m.0.cv2.bn                              | LayerNorm                             | 256    | train | 0    
+511 | model.backbone.0.projector.stages.0.0.m.0.cv2.act                             | SiLU                                  | 0      | train | 0    
+512 | model.backbone.0.projector.stages.0.0.m.1                                     | Bottleneck                            | 295 K  | train | 0    
+513 | model.backbone.0.projector.stages.0.0.m.1.cv1                                 | ConvX                                 | 147 K  | train | 0    
+514 | model.backbone.0.projector.stages.0.0.m.1.cv1.conv                            | Conv2d                                | 147 K  | train | 0    
+515 | model.backbone.0.projector.stages.0.0.m.1.cv1.bn                              | LayerNorm                             | 256    | train | 0    
+516 | model.backbone.0.projector.stages.0.0.m.1.cv1.act                             | SiLU                                  | 0      | train | 0    
+517 | model.backbone.0.projector.stages.0.0.m.1.cv2                                 | ConvX                                 | 147 K  | train | 0    
+518 | model.backbone.0.projector.stages.0.0.m.1.cv2.conv                            | Conv2d                                | 147 K  | train | 0    
+519 | model.backbone.0.projector.stages.0.0.m.1.cv2.bn                              | LayerNorm                             | 256    | train | 0    
+520 | model.backbone.0.projector.stages.0.0.m.1.cv2.act                             | SiLU                                  | 0      | train | 0    
+521 | model.backbone.0.projector.stages.0.0.m.2                                     | Bottleneck                            | 295 K  | train | 0    
+522 | model.backbone.0.projector.stages.0.0.m.2.cv1                                 | ConvX                                 | 147 K  | train | 0    
+523 | model.backbone.0.projector.stages.0.0.m.2.cv1.conv                            | Conv2d                                | 147 K  | train | 0    
+524 | model.backbone.0.projector.stages.0.0.m.2.cv1.bn                              | LayerNorm                             | 256    | train | 0    
+525 | model.backbone.0.projector.stages.0.0.m.2.cv1.act                             | SiLU                                  | 0      | train | 0    
+526 | model.backbone.0.projector.stages.0.0.m.2.cv2                                 | ConvX                                 | 147 K  | train | 0    
+527 | model.backbone.0.projector.stages.0.0.m.2.cv2.conv                            | Conv2d                                | 147 K  | train | 0    
+528 | model.backbone.0.projector.stages.0.0.m.2.cv2.bn                              | LayerNorm                             | 256    | train | 0    
+529 | model.backbone.0.projector.stages.0.0.m.2.cv2.act                             | SiLU                                  | 0      | train | 0    
+530 | model.backbone.0.projector.stages.0.1                                         | LayerNorm                             | 512    | train | 0    
+531 | model.backbone.1                                                              | PositionEmbeddingSine                 | 0      | train | 0    
+532 | criterion                                                                     | SetCriterion                          | 0      | train | 0    
+533 | criterion.matcher                                                             | HungarianMatcher                      | 0      | train | 0    
+534 | postprocess                                                                   | PostProcess                           | 0      | train | 0    
+----------------------------------------------------------------------------------------------------------------------------------------------------------
+35.4 M    Trainable params
+0         Non-trainable params
+35.4 M    Total params
+141.511   Total estimated model params size (MB)
+535       Modules in train mode
+0         Modules in eval mode
+0         Total Flops
